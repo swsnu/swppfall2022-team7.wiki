@@ -1,5 +1,8 @@
 # Team 7 : SPRINT
 ## Document Revision History
+<code>
+Rev. 1.0 2022-10-xx - initial version
+</code>
 
 ## Backgrounds
 <img src="https://user-images.githubusercontent.com/3954610/193443423-e3231732-1105-4e8d-8618-f8935665bf49.png"  width="800" height="500"/>
