@@ -18,7 +18,7 @@ Such conditions easily allow free riders and induce passive attitudes of partici
 the efficient progress of team projects. Core decisions such as dividing and combining sub-tasks,
 fixing schedules for meetings are often made lazily in horizontal form or carried on by few
 enthusiastic students. These students receive heavy burden compared to other teammates but are
-rarely compensated for their sacrifice, again discouraging voluntary leadership in group tasks
+rarely compensated for their sacrifice, again discouraging voluntary leadership in group tasks.
 
 ## Project Abstract
 SPRINT (Special Platform for Robust Integration in Novice Team)
