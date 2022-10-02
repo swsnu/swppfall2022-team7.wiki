@@ -41,14 +41,14 @@ corporations and sophisticated long-term projects.
 ## Customer
 
 ## Competitive Landscape
-| |comp1|comp2|comp3|comp4|
-|---|---|---|---|---|
-|Trello| | | | |
-|Slack| | | | |
-|Notion| | | | |
-|Flow| | | | |
-|Jira| | | | |
-|Youtrack| | | | |
+| |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|
+|---|---|---|---|---|---|---|
+|Trello| | | | | | |
+|Slack| | | | | | |
+|Notion| | | | | | |
+|Flow| | | | | | |
+|Jira| | | | | | |
+|Youtrack| | | | | | |
 
 ## User Interface Requirements
 
