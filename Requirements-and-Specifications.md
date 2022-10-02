@@ -21,7 +21,7 @@ enthusiastic students. These students receive heavy burden compared to other tea
 rarely compensated for their sacrifice, again discouraging voluntary leadership in group tasks.
 
 ## Project Abstract
-SPRINT (Special Platform for Robust Integration in Novice Team)
+**SPRINT (Special Platform for Robust Integration in Novice Team)**
 
 This proposal offers the usage of collaboration tools as a solution for the problems stated above.
 Most university group tasks are done casually through private messengers, diluting the
