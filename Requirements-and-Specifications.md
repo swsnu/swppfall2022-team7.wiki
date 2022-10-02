@@ -2,7 +2,7 @@
 ## Document Revision History
 
 ## Backgrounds
-<img src="https://user-images.githubusercontent.com/3954610/193442379-3ed10833-1232-4c43-b356-ad227ae00a2a.png"  width="800" height="500"/>
+<img src="https://user-images.githubusercontent.com/3954610/193443423-e3231732-1105-4e8d-8618-f8935665bf49.png"  width="800" height="500"/>
 
 Group projects have always been a part of educational system for the purpose of enhancing
 students’ collaboration abilities and social communication skills. However, tasks of such form are
