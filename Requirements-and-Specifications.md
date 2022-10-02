@@ -2,8 +2,33 @@
 ## Document Revision History
 
 ## Backgrounds
+Group projects have always been a part of educational system for the purpose of enhancing
+students’ collaboration abilities and social communication skills. However, tasks of such form are
+infamous for their unique pressure deriving from unpredictable situations that do not exist in
+individual assignments.
+Diving into a specific scope, the absence of leadership and structure triggers most of the
+problems regarding group tasks in universities. Temporarily constructed project teams are often
+ambiguous in terms of shape and purpose, leaving the students in a position with almost no
+motivation to participate actively.
+Such conditions easily allow free riders and induce passive attitudes of participants, which inhibit
+the efficient progress of team projects. Core decisions such as dividing and combining sub-tasks,
+fixing schedules for meetings are often made lazily in horizontal form or carried on by few
+enthusiastic students. These students receive heavy burden compared to other teammates but are
+rarely compensated for their sacrifice, again discouraging voluntary leadership in group tasks
 
 ## Project Abstract
+This proposal offers the usage of collaboration tools as a solution for the problems stated above.
+Most university group tasks are done casually through private messengers, diluting the
+significance of the project and its identity as an official ‘work.’
+In this perspective, simply the presence of a collaboration tool can already help a team by
+separating the task with external environment and setting up a formal field. Further on, if the
+tool can provide clear specifications of the project along with a quantitative analysis of each
+member’s contribution, the hurdle of free-riding can be drastically raised compared to the original
+culture. The explicit setting of task structures, deadlines, and obligations along with peer review
+functionalities will easily provide healthy pressure to the whole team.
+The requirements are well-satisfied by various collaboration tools already presented in the market.
+However, most tools come along with a steep learning curve and are suitable for large-scale
+corporations and sophisticated long-term projects. 
 
 ## Customer
 
