@@ -41,14 +41,32 @@ corporations and sophisticated long-term projects.
 ## Customer
 
 ## Competitive Landscape
-| |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|
-|---|---|---|---|---|---|---|
-|Trello| | | | | | |
-|Slack| | | | | | |
-|Notion| | | | | | |
-|Flow| | | | | | |
-|Jira| | | | | | |
-|Youtrack| | | | | | |
+| |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|
+|---|---|---|---|---|---|---|---|
+|Trello|O|O|O|O|O|X|X|
+|Slack|O|O|O|O|O|X|X|
+|Notion|O|O|O|O|O|X|X|
+|Flow|O|O|O|O|O|X|X|
+|Jira|O|O|O|O|O|X|X|
+|Youtrack|O|O|O|O|O|X|X|
+|**Sprint**|O|O|O|O|O|O|O|
+
+**SPRINT has 5 UNIQUE features**
+1. **Quantitative Peer Review**<br>
+Various stats and data are presented to aid the assessment of each student’s contribution to the project.
+
+2. **Document Version Control**<br>
+A version control system for general documents will help manage the flow and progress of tasks.
+
+3. **Random Role Assignment**<br>
+Random role assignment feature can accelerate the project by eradicating the tedious process of choosing leaders and sub-task owners.
+
+4. **Simple Team Construction & Dissolution**<br>
+Projects and teams should be easily opened and closed without complex steps, making the tool suitable for short-term temporary group tasks.
+
+5. **Intuitive Interface**<br>
+Students should be able to easily handle the system without intensivepractice or elaborate tutorials.
+
 
 ## User Interface Requirements
 
