@@ -78,6 +78,6 @@ Students should be able to easily handle the system without intensive practice o
 
 
 ## User Interface Requirements
-![프레젠테이션1](https://user-images.githubusercontent.com/3954610/194747074-7932e3f3-2626-40e9-984d-385cbbec8e3d.png)
+![프레젠테이션2](https://user-images.githubusercontent.com/3954610/194747202-1efbf540-5164-4b36-afa4-2d87b17da57e.jpg)
 
 ## User Story
