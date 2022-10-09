@@ -42,18 +42,6 @@ However, most tools come along with a steep learning curve and are suitable for 
 corporations and sophisticated long-term projects. 
 
 ## Customer
-일반적으로 SPRINT는 조별과제를 앞둔 대학생들을 대상으로 고안된 서비스다. 특히, 4인 이하의 작은 팀 구성을 위해 만들어졌으며, 쉽고 빠른 팀 결성과 해체가 주요 특징이다.
-(In general, SPRINT is the service for all university students in front of team work. Specially, it is made for team under 4 participants and easy team formation and dissolution is its important point.)
-
-* 4명 이하의 조별과제를 수행하며 팀워크를 도와줄 도구가 필요한 사람들
-(For those who have to do team work under 4 men and need a tool to help it.)
-* 공적인 공간과 사적인 공간을 분리하고 싶은 사람들
-(For those who want to divide their "public" and "private" space.)
-* 조별과제가 종료된 이후, 서로에게 익명 리뷰가 필요한 사람들
-(For those who want peer review for each other after finished team work.)
-* 팀워크를 위한 서드파티 툴이 필요하지만, 그 툴을 배우는 데 많은 시간을 쏟고 싶지 않은 사람들
-(For those who need third party tool for team work but don't want to spend their time to study it.)
-
 SPRINT targets university students facing various forms of group tasks. It supports effortless construction and dissolution of small-scale teams.
 
 * Small-scale group task participants in demand of collaboration tools
@@ -90,5 +78,6 @@ Students should be able to easily handle the system without intensive practice o
 
 
 ## User Interface Requirements
+![프레젠테이션1](https://user-images.githubusercontent.com/3954610/194747074-7932e3f3-2626-40e9-984d-385cbbec8e3d.png)
 
 ## User Story
