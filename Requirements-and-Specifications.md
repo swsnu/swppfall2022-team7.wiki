@@ -54,6 +54,13 @@ corporations and sophisticated long-term projects.
 * 팀워크를 위한 서드파티 툴이 필요하지만, 그 툴을 배우는 데 많은 시간을 쏟고 싶지 않은 사람들
 (For those who need third party tool for team work but don't want to spend their time to study it.)
 
+SPRINT targets university students facing various forms of group tasks. It supports effortless construction and dissolution of small-scale teams.
+
+* Small-scale group task participants in demand of collaboration tools
+* Students willing to distinguish private messenger with formal workspace
+* Students in need of peer review system after group tasks
+* Students craving for a collaboration tool of shallow learning curve
+
 ## Competitive Landscape
 | |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|
 |---|---|---|---|---|---|---|---|
