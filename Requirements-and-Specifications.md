@@ -81,19 +81,19 @@ Students should be able to easily handle the system without intensive practice o
 ![프레젠테이션2](https://user-images.githubusercontent.com/3954610/194747202-1efbf540-5164-4b36-afa4-2d87b17da57e.jpg)
 
 ## User Story
-|Story|Done or not|
-|---|---|
-|Sign Up| |
-|Compose Team| |
-|Profile| |
-|Meeting Day<br>Selection| |
-|Create Team Work| |
-|Create Tasks| |
-|Task List| |
-|Complete Task| |
-|Management<br>Version of<br>Document| |
-|Team Document<br>Check| |
-|Check Team Calendar| |
-|Dissolve Team| |
+|#|Story|Done or not|
+|---|---|---|
+|1|Sign Up| |
+|2|Compose Team| |
+|3|Profile| |
+|4|Meeting Day<br>Selection| |
+|5|Create Team Work| |
+|6|Create Tasks| |
+|7|Task List| |
+|8|Complete Task| |
+|9|Management<br>Version of Document| |
+|10|Team Document<br>Check| |
+|11|Check Team Calendar| |
+|12|Dissolve Team| |
 
 ### Complete Task
