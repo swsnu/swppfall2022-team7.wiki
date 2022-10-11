@@ -97,3 +97,27 @@ Students should be able to easily handle the system without intensive practice o
 |12|Dissolve Team| |
 
 ### Complete Task
+
+**Feature:** Complete Task
+
+**Actors:** Users who want to mark down a task as complete one.
+
+**Precondition:** User in Task List Page already has some tasks.
+
+**Trigger:** User goes to Task List Page and see task list.
+
+**Scenario:**
+
+1. At first, user click the task which he/she wants to change its status.
+2. Then, Task Edit Page is shown up.
+3. If it is required, user can upload new version of documents and change detail of the task or its description.
+4. User clicks “Complete Task” button.
+5. User goes back to Task List Page and the task is changed to “completed” task.
+
+**Exceptions:**
+
+* While user1 is changing detail of a task to complete it, user2 can delete or edit the task.
+
+**Acceptance Test:**
+
+* When user clicks “Complete Task” button in Task Edit Page, the task should be changed its status to “completed” task. 
