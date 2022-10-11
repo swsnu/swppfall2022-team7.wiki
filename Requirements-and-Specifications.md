@@ -106,18 +106,41 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger:** User goes to Task List Page and sees task list.
 
-**Scenario:**
+**Scenario 1-1 : Complete Task**
 
 1. At first, user click the task which he/she wants to change its status.
 2. Then, Task Edit Page is shown up.
-3. If it is required, user can upload new version of documents and change detail of the task or its description.
+3. If it is required, user can upload new version of documents(Scenario 1-2, 1-3, 1-4) and change detail of the task or its description.
 4. User clicks “Complete Task” button.
 5. User goes back to Task List Page and the task is changed to “completed” task.
 
+**Scenario 1-2: Update Document**
+
+1. User is in Task Edit Page.
+2. On the right, user can find task document spaces that is already connected to the task.
+3. User clicks one of the spaces and upload box is shown up. User can upload new version of document through it.
+4. Then HEAD of the document space is now pointing out the file user just uploaded.
+
+**Scenario 1-3: Create New Document Space**
+
+1. User is in Task Edit Page.
+2. On the right, user can find task document spaces and “New Document space” button.
+3. User clicks the button and Document Space Create Page is shown up.
+
+**Scenario 1-4: Connect Existing Document Space to the Task**
+
+1. User is in Task Edit Page.
+2. On the bottom of the page, user can find a list of project document spaces.
+3. User drag the space he/she wants to connect and drop it on task document space that is on the right of the page.
+
 **Exceptions:**
 
-* While user1 changes detail of a task to complete it, user2 can delete or edit the task.
+* While user1 is changing detail of a task to complete it, user2 can delete or edit the task.
+* While user1 is connecting existing document space to the task, user2 can delete the space.
 
 **Acceptance Test:**
 
 * When user clicks “Complete Task” button in Task Edit Page, the task should be changed to “completed” task. 
+* When user uploads new version of document, document version management system should update its version status.
+* When user clicks “New Document space” button, new project document space should be created to the project.
+* When user drag and drop existing document space to the project, the selected document space should be connected to the project.
