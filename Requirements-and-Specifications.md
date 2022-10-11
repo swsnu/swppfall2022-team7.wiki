@@ -91,12 +91,13 @@ Students should be able to easily handle the system without intensive practice o
 |6|Create Tasks| |
 |7|Task List| |
 |8|Complete Task| |
-|10|Project Document| |
-|9|Management<br>Version of Document| |
+|9|Project Document| |
+|10|Management<br>Version of Document| |
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
-**Feature:** 8. Complete Task
+### 8. Complete Task
+**Feature:** Complete Task
 
 **Actors:** Users who want to mark down a task as complete one.
 
@@ -143,8 +144,8 @@ Students should be able to easily handle the system without intensive practice o
 * When user clicks “New Document space” button, new project document space should be created to the project.
 * When user drag and drop existing document space to the project, the selected document space should be connected to the project.
 
-
-**Feature:** 9. Project Document
+### 9. Project Document
+**Feature:** Project Document
 
 **Actors:** Users who want to see all documents in the project in a page.
 
@@ -168,8 +169,8 @@ Students should be able to easily handle the system without intensive practice o
 * When user clicks “Team Document” button, all of document spaces in the project should be displayed in Document List Page.
 * When user clicks a document in Document List Page, all versions of document should be displayed.
 
-
-**Feature:** 10. Management Version of Document
+### 10. Management Version of Document
+**Feature:** Management Version of Document
 
 **Actors:** Users who want to change HEAD version of document.
 
