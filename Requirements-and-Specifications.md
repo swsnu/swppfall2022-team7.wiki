@@ -96,7 +96,7 @@ Students should be able to easily handle the system without intensive practice o
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
-### Complete Task
+### 8. Complete Task
 
 **Feature:** Complete Task
 
