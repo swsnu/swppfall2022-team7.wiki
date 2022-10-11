@@ -104,7 +104,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Precondition:** User in Task List Page already has some tasks.
 
-**Trigger:** User goes to Task List Page and see task list.
+**Trigger:** User goes to Task List Page and sees task list.
 
 **Scenario:**
 
@@ -116,8 +116,8 @@ Students should be able to easily handle the system without intensive practice o
 
 **Exceptions:**
 
-* While user1 is changing detail of a task to complete it, user2 can delete or edit the task.
+* While user1 changes detail of a task to complete it, user2 can delete or edit the task.
 
 **Acceptance Test:**
 
-* When user clicks “Complete Task” button in Task Edit Page, the task should be changed its status to “completed” task. 
+* When user clicks “Complete Task” button in Task Edit Page, the task should be changed to “completed” task. 
