@@ -91,18 +91,16 @@ Students should be able to easily handle the system without intensive practice o
 |6|Create Tasks| |
 |7|Task List| |
 |8|Complete Task| |
+|10|Project Document| |
 |9|Management<br>Version of Document| |
-|10|Team Document<br>Check| |
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
-### 8. Complete Task
-
-**Feature:** Complete Task
+**Feature:** 8. Complete Task
 
 **Actors:** Users who want to mark down a task as complete one.
 
-**Precondition:** User in Task List Page already has some tasks.
+**Precondition:** User in Task List Page and there are already some tasks.
 
 **Trigger:** User goes to Task List Page and sees task list.
 
@@ -144,3 +142,52 @@ Students should be able to easily handle the system without intensive practice o
 * When user uploads new version of document, document version management system should update its version status.
 * When user clicks “New Document space” button, new project document space should be created to the project.
 * When user drag and drop existing document space to the project, the selected document space should be connected to the project.
+
+
+**Feature:** 9. Project Document
+
+**Actors:** Users who want to see all documents in the project in a page.
+
+**Precondition:** User in Project Main Page. There is already some document in the project.
+
+**Trigger:** User clicks “Team Document” button.
+
+**Scenario **
+
+1. User clicks “Team Document” button.
+2. User goes to Document List Page.
+3. If user wants to see the version of specific document, he/she can click the document and go to Document Detail Page.
+
+**Exceptions:**
+
+* There can be no documents in the project. We should handle it.
+* While user1 click the document to see its detail, user2 can delete the document space.
+
+**Acceptance Test:**
+
+* When user clicks “Team Document” button, all of document spaces in the project should be displayed in Document List Page.
+* When user clicks a document in Document List Page, all versions of document should be displayed.
+
+
+**Feature:** 10. Management Version of Document
+
+**Actors:** Users who want to change HEAD version of document.
+
+**Precondition:** User in Project Main Page. There is already some document in the project.
+
+**Trigger:** User clicks “Team Document” button.
+
+**Scenario **
+
+1. User clicks “Team Document” button.
+2. User goes to Document List Page.
+3. User can click the document he/she wants to change its HEAD and go to Document Detail Page that contains versions of the document.
+4. User clicks the file that he/she wants to make as HEAD of the document, and then the file becomes the HEAD.
+
+**Exceptions:**
+
+* There can be a document space which has no file
+
+**Acceptance Test:**
+
+* When user clicks the file that is not HEAD yet, the file and its version should be the HEAD of the document space.
