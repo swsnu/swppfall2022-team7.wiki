@@ -118,6 +118,7 @@ Students should be able to easily handle the system without intensive practice o
 
 * The User does not put the project name or subject name.
 * The User put none of a team member.
+
 **Acceptance Test**:
 
 * Given the user puts the proper project and subject name, also adds at least one team member.
