@@ -125,6 +125,34 @@ Students should be able to easily handle the system without intensive practice o
 * When the user clicks the "create" button
 * Then the user go back to main page and get an alert "The invitation mail has been successfully sent to the team members."
 
+### 3. Profile
+**Feature**: Edit Profile
+
+**Actors**: User who wants to edit the profile
+
+**Precondition**: User who has an account.
+
+**Trigger**: User clicks "Profile Edit" button in My page.
+
+**Scenario**:
+
+1. User clicks “Profile Edit” button.
+2. User goes to Profile Edit Page.
+3. User puts the phone number.
+4. User puts the time table.
+5. User puts the profile image.
+6. User clicks the "confirm" button
+
+**Exceptions**:
+
+* The phone number does not match to the proper format.
+* User puts too big size of image to save.
+
+**Acceptance Test**:
+
+* Given the user puts the proper phone number, timetable, profile image (these can be null)
+* When the user clicks the "confirm" button
+* Then the user go back to profile page, get an alert message "Profile is edited successfully." and check the change that he or she made.
 
 ### 4. Schedule Project Meeting
 **Feature:** Schedule project meeting
