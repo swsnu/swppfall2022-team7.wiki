@@ -199,6 +199,35 @@ Students should be able to easily handle the system without intensive practice o
 * When the user clicks on the “Create Project Meeting” button.
 * Then the user should go back to 'Team Calendar' page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
 
+### 5. Create Team Task
+**Feature:** Create Team Task
+
+**Actors:** Project members(including head)
+
+**Precondition:** User should have an account and be a member of the team.
+
+**Trigger:** Member clicks "New Task" button in main page of specific project.
+
+**Scenario:** 
+
+1. User clicks "New Task" button.
+2. User puts the title of team task.
+3. User puts the due-date of the task.
+4. User puts the detail task content. They can add any type of guide document. (pdf, hwp, docx, ...)
+5. User clicks "confirm" button.
+
+**Exceptions:**
+
+* The user selects the due-date before now
+* The user does not put the title, date or task detail.
+* The user attaches the large size of files.
+
+**Acceptance Test:**
+
+* Given the user has proper title, detail and due-date.
+* When the user clicks on the “Confirm” button.
+* Then the user should go back to main page of the project which has new team task with the alert “New team task has been created”.
+
 ### 6. Create Tasks
 **Feature**: Adding project task
 
