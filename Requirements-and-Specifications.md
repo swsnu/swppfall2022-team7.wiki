@@ -105,7 +105,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger:** Member clicks "Create Project Meeting" button.
 
-**Scenario : 
+**Scenario :** 
 
 1. The page displays a new calendar that shows schedules already existing in project.
 2. User can select certain day in calendar to make an meeting schedule.
@@ -131,7 +131,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger:** User clicks "My task" button in 'project main' page.
 
-**Scenario : 
+**Scenario : **
 
 1. The page displays the list of user's tasks in that project.
 2. Each task in lists contains due date, task name and content, wether it is fulfilled or not, etc.
