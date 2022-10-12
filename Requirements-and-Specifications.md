@@ -50,7 +50,7 @@ SPRINT targets university students facing various forms of group tasks. It suppo
 * Students craving for a collaboration tool of shallow learning curve
 
 ## Competitive Landscape
-|Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|Easy<br>Construction<br>&<br>Dissolution|Light Version<br>for<br>Sprint Team|Cost<br>Free|
+|Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|Easy<br>Construction<br>&<br>Dissolution|Light Version for<br>Sprint Team|Cost<br>Free|
 |---|---|---|---|---|---|---|---|---|---|
 |Slack|O|X|O|X|X|X|X|X|X|X|
 |Notion|O|O|X|O|O|X|X|X|X|X|
