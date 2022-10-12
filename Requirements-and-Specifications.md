@@ -326,7 +326,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger:** User clicks “Team Document” button.
 
-**Scenario **
+**Scenario**
 
 1. User clicks “Team Document” button.
 2. User goes to Document List Page.
