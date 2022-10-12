@@ -96,6 +96,57 @@ Students should be able to easily handle the system without intensive practice o
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
+### 4. Schedule Project Meeting
+**Feature:** Schedule project meeting
+
+**Actors:** Project members(including head)
+
+**Precondition:** Every members in project should be registered users, certain project has to exist, member who wants to schedule meeting has to be logged in.
+
+**Trigger:** Member clicks "Create Project Meeting" button.
+
+**Scenario : 
+
+1. The page displays a new calendar that shows schedules already existing in project.
+2. User can select certain day in calendar to make an meeting schedule.
+3. When a day is selected, user can find time table of the day chosen on the left. The time table is based on member's time schedule which each member has given before, so the user can choose starting time and end time of the meeting only among times possible for all members.
+
+**Exceptions:**
+
+* The user does not select start, end time of meeting.
+* There may be no time such that holds for all members in project.
+
+**Acceptance Test:**
+
+* Given the user has successfully select meeting's start time and end time.
+* When the user clicks on the “Create Project Meeting” button.
+* Then the user should go back to 'Team Calendar' page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
+
+### 7. Check Own Task Lists
+**Feature:** Check own task lists
+
+**Actors:** All users.
+
+**Precondition:** A user should be in more than one project, so that he has more than one task. He should be registered users, and logged in to see own task list.
+
+**Trigger:** User clicks "My task" button in 'project main' page.
+
+**Scenario : 
+
+1. The page displays the list of user's tasks in that project.
+2. Each task in lists contains due date, task name and content, wether it is fulfilled or not, etc.
+3. User can only check what tasks he has.
+
+**Exceptions:**
+
+* User has no task in that project.
+
+**Acceptance Test:**
+
+* Given user has more than one task in that project.
+* When the user clicks on the “My task” button.
+* Then the user can see his entire tasks with extra info.
+
 ### 8. Complete Task
 **Feature:** Complete Task
 
@@ -192,3 +243,27 @@ Students should be able to easily handle the system without intensive practice o
 **Acceptance Test:**
 
 * When user clicks the file that is not HEAD yet, the file and its version should be the HEAD of the document space.
+
+### 12. Dissolve Project
+**Feature:** Dissolve project
+
+**Actors:** Head of each project, and maybe some members of project.
+
+**Precondition:** A user should be registered user, logged in, in existing project which will be dissolved with authority to dissolve.
+
+**Trigger:** User clicks "Dissolve this project" button in "Project management" page.
+
+**Scenario : 
+
+1. The page has many buttons including "Dissolve this project" button.
+2. Authorized user can dissolve project with clicking "Dissolve this project" button.
+
+**Exceptions:**
+
+* User who isn't authorized for project dissolving clicks this button.
+
+**Acceptance Test:**
+
+* Given user is authorized for dissolving this project.
+* When the user clicks on the “Dissolve this project” button
+* Then the project will be deleted in each member's project list and entire data of that project is deleted. The team is dissolved.
