@@ -96,6 +96,25 @@ Students should be able to easily handle the system without intensive practice o
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
+### 1. Sign Up
+**Feature**: User sign up
+
+**Actors**: A potential user willing to sign up
+
+**Precondition**: No preconditions required
+
+**Trigger**: The user clicks on the “Sign up” button
+
+**Scenario**:
+
+1. The user is routed to the signup page.
+2. The user fills in his or her name, email, and password information.
+3. The user finishes the signup by clicking the “Sign up” button.
+
+**Exceptions**: The user does not fill out all fields for valid sign up.
+
+**Acceptance Test**: Given that the user fills out all the required fields and clicks the “Sign up” button, the user should see the message “Sign up complete, Please log in with your account.”
+
 ### 2. Compose team
 **Feature**: Compose team
 
@@ -180,6 +199,26 @@ Students should be able to easily handle the system without intensive practice o
 * When the user clicks on the “Create Project Meeting” button.
 * Then the user should go back to 'Team Calendar' page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
 
+### 6. Create Tasks
+**Feature**: Adding project task
+
+**Actors**: A teammate willing to add a project task
+
+**Precondition**: The user should be part of the project team.
+
+**Trigger**: The user clicks on the “Add Task” button.
+
+**Scenario**
+1. The user is routed to the “New task” page.
+2. The user fills in the task name, and clicks the “Create Task” button. (More fields?)
+3. The user is routed to the task page.
+
+**Exceptions**: The user fills in an invalid task name.
+
+**Acceptance Test**:
+* When the user clicks the “Add Task” button, the “New task” page should appear.
+* Given that the user fills in a valid task name and clicks the “Create Task” button, the user should be routed to the new task page.
+
 ### 7. Check Own Task Lists
 **Feature:** Check own task lists
 
@@ -262,7 +301,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger:** User clicks “Team Document” button.
 
-**Scenario **
+**Scenario**
 
 1. User clicks “Team Document” button.
 2. User goes to Document List Page.
@@ -301,6 +340,29 @@ Students should be able to easily handle the system without intensive practice o
 **Acceptance Test:**
 
 * When user clicks the file that is not HEAD yet, the file and its version should be the HEAD of the document space.
+
+### 11. Check Team Calendar
+**Feature**: Team Schedule Check
+
+**Actors**: A teammate willing to check team schedule
+
+**Precondition**: The user should be part of the project team.
+
+**Trigger**: The user clicks on the “Team Calendar” button.
+
+**Scenario**:
+1. The user is routed to the team calendar page.
+2. The user checks the deadlines of all team tasks.
+3. The user can change the date scale for short-term, long-term views.
+4. The user clicks on a certain task to view the task pop-up.
+5. The user can move to the task page by clicking the button in the task pop-up.
+
+**Exceptions**: No exceptions possible
+
+**Acceptance Test**:
+* When the user clicks on the day, week, month tab, the calendar scale should change to user’s selection.
+* When the user clicks on a certain task on the calendar, the corresponding pop-up should appear.
+* When the user clicks on the “View more” button in the pop-up, the user should be routed to the corresponding task page.
 
 ### 12. Dissolve Project
 **Feature:** Dissolve project
