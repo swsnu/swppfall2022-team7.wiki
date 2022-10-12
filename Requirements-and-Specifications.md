@@ -96,6 +96,35 @@ Students should be able to easily handle the system without intensive practice o
 |11|Check Team Calendar| |
 |12|Dissolve Team| |
 
+### 2. Compose team
+**Feature**: Compose team
+
+**Actors**: User who wants to compose new team
+
+**Precondition**: User who has an account.
+
+**Trigger**: User clicks "New Project" button in Main page.
+
+**Scenario **
+
+1. User clicks “New Project” button.
+2. User goes to Create Project Page.
+3. User puts the project name on the top of the page.
+4. User puts the subject name.
+5. User adds the team member's email. (the member's do not need to have an account.)
+6. User clicks the "create" button
+
+**Exceptions**:
+
+* The User does not put the project name or subject name.
+* The User put none of a team member.
+**Acceptance Test**:
+
+* Given the user puts the proper project and subject name, also adds at least one team member.
+* When the user clicks the "create" button
+* Then the user go back to main page and get an alert "The invitation mail has been successfully sent to the team members."
+
+
 ### 4. Schedule Project Meeting
 **Feature:** Schedule project meeting
 
