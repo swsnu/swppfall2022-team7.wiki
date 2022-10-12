@@ -50,15 +50,13 @@ SPRINT targets university students facing various forms of group tasks. It suppo
 * Students craving for a collaboration tool of shallow learning curve
 
 ## Competitive Landscape
-| |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|
+| |Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|Easy<br>construction&Dissolution|
 |---|---|---|---|---|---|---|---|
-|Trello|O|O|O|O|O|X|X|
-|Slack|O|O|O|O|O|X|X|
-|Notion|O|O|O|O|O|X|X|
-|Flow|O|O|O|O|O|X|X|
-|Jira|O|O|O|O|O|X|X|
-|Youtrack|O|O|O|O|O|X|X|
-|**Sprint**|O|O|O|O|O|O|O|
+|Slack|O|X|O|X|X|X|X|X|
+|Notion|O|O|X|O|O|X|X|X|
+|Flow|O|O|O|O|O|X|X|X|
+|Jira|O|O|O|O|O|X|X|X|
+|**Sprint**|O|O|O|O|O|O|O|O|
 
 **SPRINT has 5 UNIQUE features**
 1. **Quantitative Peer Review**<br>
