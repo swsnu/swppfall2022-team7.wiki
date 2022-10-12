@@ -105,7 +105,7 @@ Students should be able to easily handle the system without intensive practice o
 
 **Trigger**: User clicks "New Project" button in Main page.
 
-**Scenario **
+**Scenario**:
 
 1. User clicks “New Project” button.
 2. User goes to Create Project Page.
