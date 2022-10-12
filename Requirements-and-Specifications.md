@@ -1,7 +1,7 @@
 # Team 7 : SPRINT
 ## Document Revision History
 <code>
-Rev. 1.0 2022-10-xx - initial version
+Rev. 1.0 2022-10-12 - initial version
 </code>
 
 ## Backgrounds
