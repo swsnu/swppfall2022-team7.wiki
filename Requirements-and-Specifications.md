@@ -188,11 +188,11 @@ Students should be able to easily handle the system without intensive practice o
 
 **Precondition:** Every members in project should be registered users, certain project has to exist, member who wants to schedule meeting has to be logged in.
 
-**Trigger:** Member clicks "Create Project Meeting" button.
+**Trigger:** Member clicks "Create Project Meeting" button in "Project Calendar Page".
 
 **Scenario:** 
 
-1. The page displays a new calendar that shows schedules already existing in project.
+1. The "Create Project Meeting" page displays a new calendar that shows schedules already existing in project.
 2. User can select certain day in calendar to make an meeting schedule.
 3. When a day is selected, user can find time table of the day chosen on the left. The time table is based on member's time schedule which each member has given before, so the user can choose starting time and end time of the meeting only among times possible for all members.
 
@@ -205,7 +205,7 @@ Students should be able to easily handle the system without intensive practice o
 
 * Given the user has successfully select meeting's start time and end time.
 * When the user clicks on the “Create Project Meeting” button.
-* Then the user should go back to 'Team Calendar' page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
+* Then the user should go back to "Project Calendar" page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
 
 ### 5. Create Team Work
 **Feature:** Create team work.
