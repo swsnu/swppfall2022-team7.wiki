@@ -5,7 +5,8 @@ Rev. 1.0 2022-10-12 - initial version
 </code>
 
 ## Backgrounds
-<img src="https://user-images.githubusercontent.com/3954610/193443423-e3231732-1105-4e8d-8618-f8935665bf49.png"  width="800" height="500"/>
+<img src="https://user-images.githubusercontent.com/3954610/195656822-658f17f9-ea67-48d2-bc65-4d620c506724.png"  width="800" height="500"/>
+
 
 Group projects have always been a part of educational system for the purpose of enhancing
 students’ collaboration abilities and social communication skills. However, tasks of such form are
