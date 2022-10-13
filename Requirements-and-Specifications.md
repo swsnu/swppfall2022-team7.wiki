@@ -139,7 +139,7 @@ Students should be able to easily handle the system without intensive practice o
 3. User puts the project name on the top of the page.
 4. User puts the subject name.
 5. User adds the team member's email. (the member's do not need to have an account.)
-6. User clicks the "compose" button.
+6. User clicks the "Compose" button.
 
 **Exceptions**:
 
@@ -149,7 +149,7 @@ Students should be able to easily handle the system without intensive practice o
 **Acceptance Test**:
 
 * Given the user puts the proper project and subject name, also adds at least one team member.
-* When the user clicks the "create" button.
+* When the user clicks the "Compose" button.
 * Then the user go back to main page and get an alert "The invitation mail has been successfully sent to the team members.".
 
 ### 3. Profile
