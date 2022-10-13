@@ -41,6 +41,16 @@ The requirements are well-satisfied by various collaboration tools already prese
 However, most tools come along with a steep learning curve and are suitable for large-scale
 corporations and sophisticated long-term projects. 
 
+sprint는 위에서 지적한 문제들을 해결하기 위해 고안된 협업 도구이다. 대학생들의 조별 과제를 위한 공적인 공간을 마련해줌으로써 학생들이 성공적으로 조별 과제를 마칠 수 있도록 도와준다.
+
+대학생은 전문적인 회사와는 달리 협업 툴을 익히기 위해 많은 시간을 투자할 수 없다. 그래서 sprint는 Trello, Jira, Notion 등과 비슷하면서도 훨씬 사용하기 쉽게 설계되었다. 또한, 한 학기(3개월)이라는 짧은 시간만 함께 하는 조별 과제 특성 상 그 어떤 툴보다도 쉬운 팀 형성과 해체 기능을 지원한다.
+
+Sprint에서 생성된 프로젝트 내부에서는 자신에게 할당된 태스크를 관리하고 편집할 수 있으며 태스크에 해당하는 문서를 서버에 업로드할 수 있다. 문서의 버전을 시간대별로 저장, 관리할 수 있으며 후에 문제가 발생했을 경우 이전 버전으로의 롤백도 자유롭다.
+
+조별 과제의 가장 큰 문제는 무임승차자가 발생할 수 있다는 점이다. sprint는 이 문제를 해결하기 위해 무작위 역할 배정과 자동 기여도 측정 기능을 제공한다. 기여도 측정을 통해 조원들은 자신의 기여도를 실시간으로 확인할 수 있고 이를 통해 과제의 현재 상태를 진단할 수 있고 동기부여를 얻을 수 있다.
+sprint가 조별과제의 늪에서 허덕이는 대학생들에게 한줄기 빛이 되기를 바란다.
+
+
 ## Customer
 SPRINT targets university students facing various forms of group tasks. It supports effortless construction and dissolution of small-scale teams.
 
