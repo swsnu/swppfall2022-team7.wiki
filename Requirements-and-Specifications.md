@@ -50,17 +50,17 @@ SPRINT targets university students facing various forms of group tasks. It suppo
 * Students craving for a collaboration tool of shallow learning curve
 
 ## Competitive Landscape
-|Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Peer<br>Review|Easy<br>Construction<br>&<br>Dissolution|Light Version for<br>Sprint Team|Cost<br>Free|
-|---|---|---|---|---|---|---|---|---|---|
-|Slack|O|X|O|X|X|X|X|X|X|X|
-|Notion|O|O|X|O|O|X|X|X|X|X|
-|Flow|O|O|O|O|O|X|X|X|X|X|
-|Jira|O|O|O|O|O|X|X|X|X|X|
-|**Sprint**|O|O|O|O|O|O|O|O|O|O|
+|Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Contribution<br>Analysis|Easy<br>Construction<br>&<br>Dissolution|Light Version for<br>Sprint Team|Cost<br>Free|Random Role<br>Assignment|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Slack|O|X|O|X|X|X|X|X|X|X|X|
+|Notion|O|O|X|O|O|X|X|X|X|X|X|
+|Flow|O|O|O|O|O|X|X|X|X|X|X|
+|Jira|O|O|O|O|O|X|X|X|X|X|X|
+|**Sprint**|O|O|O|O|O|O|O|O|O|O|O|
 
 **SPRINT has 5 UNIQUE features**
-1. **Quantitative Peer Review**<br>
-Various stats and data are presented to aid the assessment of each student’s contribution to the project.
+1. **Quantitative Contritution Analysis**<br>
+Various stats and data are presented for the assessment of each student’s contribution to the project. E.g., each student's share in tasks, uploaded file, etc.
 
 2. **Document Version Control**<br>
 A version control system for general documents will help manage the flow and progress of tasks.
@@ -82,26 +82,26 @@ Students should be able to easily handle the system without intensive practice o
 |#|Story|Done or not|
 |---|---|---|
 |1|Sign Up| |
-|2|Compose Team| |
+|2|Create Project| |
 |3|Profile| |
-|4|Meeting Day<br>Selection| |
+|4|Schedule Project Meeting| |
 |5|Create Team Work| |
 |6|Create Tasks| |
-|7|Task List| |
+|7|Check Own Task Lists| |
 |8|Complete Task| |
 |9|Project Document| |
 |10|Management<br>Version of Document| |
-|11|Check Team Calendar| |
-|12|Dissolve Team| |
+|11|Check Project Calendar| |
+|12|Dissolve Project| |
 
 ### 1. Sign Up
-**Feature**: User sign up
+**Feature**: User sign up.
 
-**Actors**: A potential user willing to sign up
+**Actors**: A potential user willing to sign up.
 
-**Precondition**: No preconditions required
+**Precondition**: No preconditions required.
 
-**Trigger**: The user clicks on the “Sign up” button
+**Trigger**: The user clicks on the “Sign up” button.
 
 **Scenario**:
 
@@ -111,12 +111,12 @@ Students should be able to easily handle the system without intensive practice o
 
 **Exceptions**: The user does not fill out all fields for valid sign up.
 
-**Acceptance Test**: Given that the user fills out all the required fields and clicks the “Sign up” button, the user should see the message “Sign up complete, Please log in with your account.”
+**Acceptance Test**: Given that the user fills out all the required fields and clicks the “Sign up” button, the user should see the message “Sign up complete, Please log in with your account.”.
 
-### 2. Compose team
-**Feature**: Compose team
+### 2. Compose Project
+**Feature**: Compose project.
 
-**Actors**: User who wants to compose new team
+**Actors**: User who wants to compose new project.
 
 **Precondition**: User who has an account.
 
@@ -129,7 +129,7 @@ Students should be able to easily handle the system without intensive practice o
 3. User puts the project name on the top of the page.
 4. User puts the subject name.
 5. User adds the team member's email. (the member's do not need to have an account.)
-6. User clicks the "create" button
+6. User clicks the "create" button.
 
 **Exceptions**:
 
@@ -139,11 +139,11 @@ Students should be able to easily handle the system without intensive practice o
 **Acceptance Test**:
 
 * Given the user puts the proper project and subject name, also adds at least one team member.
-* When the user clicks the "create" button
-* Then the user go back to main page and get an alert "The invitation mail has been successfully sent to the team members."
+* When the user clicks the "create" button.
+* Then the user go back to main page and get an alert "The invitation mail has been successfully sent to the team members.".
 
 ### 3. Profile
-**Feature**: Edit Profile
+**Feature**: Edit profile
 
 **Actors**: User who wants to edit the profile
 
@@ -158,7 +158,7 @@ Students should be able to easily handle the system without intensive practice o
 3. User puts the phone number.
 4. User puts the time table.
 5. User puts the profile image.
-6. User clicks the "confirm" button
+6. User clicks the "confirm" button.
 
 **Exceptions**:
 
@@ -167,14 +167,14 @@ Students should be able to easily handle the system without intensive practice o
 
 **Acceptance Test**:
 
-* Given the user puts the proper phone number, timetable, profile image (these can be null)
-* When the user clicks the "confirm" button
+* Given the user puts the proper phone number, timetable, profile image(these can be null).
+* When the user clicks the "confirm" button.
 * Then the user go back to profile page, get an alert message "Profile is edited successfully." and check the change that he or she made.
 
 ### 4. Schedule Project Meeting
-**Feature:** Schedule project meeting
+**Feature:** Schedule project meeting.
 
-**Actors:** Project members(including head)
+**Actors:** Project members(including head).
 
 **Precondition:** Every members in project should be registered users, certain project has to exist, member who wants to schedule meeting has to be logged in.
 
@@ -197,26 +197,26 @@ Students should be able to easily handle the system without intensive practice o
 * When the user clicks on the “Create Project Meeting” button.
 * Then the user should go back to 'Team Calendar' page which has new meeting schedule of user's team with the pop-up message “Your meeting schedule has been created”.
 
-### 5. Create Team Task
-**Feature:** Create Team Task
+### 5. Create Team Work
+**Feature:** Create team work.
 
-**Actors:** Project members(including head)
+**Actors:** Project members(including head).
 
 **Precondition:** User should have an account and be a member of the team.
 
-**Trigger:** Member clicks "New Task" button in main page of specific project.
+**Trigger:** Member clicks "New Work" button in main page of specific project.
 
 **Scenario:** 
 
-1. User clicks "New Task" button.
-2. User puts the title of team task.
-3. User puts the due-date of the task.
-4. User puts the detail task content. They can add any type of guide document. (pdf, hwp, docx, ...)
+1. User clicks "New Work" button.
+2. User puts the title of team work.
+3. User puts the due-date of the work.
+4. User puts the detail work content. They can add any type of guide document. (pdf, hwp, docx, ...)
 5. User clicks "confirm" button.
 
 **Exceptions:**
 
-* The user selects the due-date before now
+* The user selects the due-date before now.
 * The user does not put the title, date or task detail.
 * The user attaches the large size of files.
 
@@ -224,12 +224,12 @@ Students should be able to easily handle the system without intensive practice o
 
 * Given the user has proper title, detail and due-date.
 * When the user clicks on the “Confirm” button.
-* Then the user should go back to main page of the project which has new team task with the alert “New team task has been created”.
+* Then the user should go back to main page of the project which has new team work with the alert “New team work has been created”.
 
 ### 6. Create Tasks
-**Feature**: Adding project task
+**Feature**: Creating project task.
 
-**Actors**: A teammate willing to add a project task
+**Actors**: A teammate willing to add a project task.
 
 **Precondition**: The user should be part of the project team.
 
@@ -247,7 +247,7 @@ Students should be able to easily handle the system without intensive practice o
 * Given that the user fills in a valid task name and clicks the “Create Task” button, the user should be routed to the new task page.
 
 ### 7. Check Own Task Lists
-**Feature:** Check own task lists
+**Feature:** Check own task lists.
 
 **Actors:** All users.
 
@@ -272,7 +272,7 @@ Students should be able to easily handle the system without intensive practice o
 * Then the user can see his entire tasks with extra info.
 
 ### 8. Complete Task
-**Feature:** Complete Task
+**Feature:** Complete task.
 
 **Actors:** Users who want to mark down a task as complete one.
 
@@ -320,7 +320,7 @@ Students should be able to easily handle the system without intensive practice o
 * When user drag and drop existing document space to the project, the selected document space should be connected to the project.
 
 ### 9. Project Document
-**Feature:** Project Document
+**Feature:** Project document.
 
 **Actors:** Users who want to see all documents in the project in a page.
 
@@ -345,41 +345,41 @@ Students should be able to easily handle the system without intensive practice o
 * When user clicks a document in Document List Page, all versions of document should be displayed.
 
 ### 10. Management Version of Document
-**Feature:** Management Version of Document
+**Feature:** Management Version of Document.
 
 **Actors:** Users who want to change HEAD version of document.
 
 **Precondition:** User in Project Main Page. There is already some document in the project.
 
-**Trigger:** User clicks “Team Document” button.
+**Trigger:** User clicks “Project Document” button.
 
 **Scenario**
 
-1. User clicks “Team Document” button.
+1. User clicks “Project Document” button.
 2. User goes to Document List Page.
 3. User can click the document he/she wants to change its HEAD and go to Document Detail Page that contains versions of the document.
 4. User clicks the file that he/she wants to make as HEAD of the document, and then the file becomes the HEAD.
 
 **Exceptions:**
 
-* There can be a document space which has no file
+* There can be a document space which has no file.
 
 **Acceptance Test:**
 
 * When user clicks the file that is not HEAD yet, the file and its version should be the HEAD of the document space.
 
-### 11. Check Team Calendar
-**Feature**: Team Schedule Check
+### 11. Check Project Calendar
+**Feature**: Check project schedule.
 
-**Actors**: A teammate willing to check team schedule
+**Actors**: A project member willing to check team schedule.
 
 **Precondition**: The user should be part of the project team.
 
-**Trigger**: The user clicks on the “Team Calendar” button.
+**Trigger**: The user clicks on the “Project Calendar” button.
 
 **Scenario**:
-1. The user is routed to the team calendar page.
-2. The user checks the deadlines of all team tasks.
+1. The user is routed to the project calendar page.
+2. The user checks the deadlines of all team works and tasks.
 3. The user can change the date scale for short-term, long-term views.
 4. The user clicks on a certain task to view the task pop-up.
 5. The user can move to the task page by clicking the button in the task pop-up.
@@ -392,7 +392,7 @@ Students should be able to easily handle the system without intensive practice o
 * When the user clicks on the “View more” button in the pop-up, the user should be routed to the corresponding task page.
 
 ### 12. Dissolve Project
-**Feature:** Dissolve project
+**Feature:** Dissolve project.
 
 **Actors:** Head of each project, and maybe some members of project.
 
@@ -412,5 +412,5 @@ Students should be able to easily handle the system without intensive practice o
 **Acceptance Test:**
 
 * Given user is authorized for dissolving this project.
-* When the user clicks on the “Dissolve this project” button
-* Then the project will be deleted in each member's project list and entire data of that project is deleted. The team is dissolved.
+* When the user clicks on the “Dissolve this project” button.
+* Then the project will be deleted in each member's project list and entire data of that project is deleted. The project is dissolved.
