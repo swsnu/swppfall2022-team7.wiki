@@ -42,13 +42,13 @@ SPRINT targets university students facing various forms of group tasks. It suppo
 * Students craving for a collaboration tool of shallow learning curve
 
 ## Competitive Landscape
-|Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document|Contribution<br>Check|Contribution<br>Analysis|Easy<br>Construction<br>&<br>Dissolution|Light Version for<br>Sprint Team|Cost<br>Free|Random Role<br>Assignment|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Slack|O|X|O|X|X|X|X|X|X|X|X|
-|Notion|O|O|X|O|O|X|X|X|X|X|X|
-|Flow|O|O|O|O|O|X|X|X|X|X|X|
-|Jira|O|O|O|O|O|X|X|X|X|X|X|
-|**Sprint**|O|O|O|O|O|O|O|O|O|O|O|
+||Team<br>Formation|Task<br>Management|Communication|Schedule<br>Management|Document<br>Version<br>Control|Contribution<br>Analysis|Random Role<br>Assignment|Shallow<br>Learning<br>Curve
+|---|---|---|---|---|---|---|---|---|
+|Slack|O|X|O|X|X|X|X|X|
+|Notion|O|O|X|O|X|X|X|X|
+|Flow|O|O|O|O|X|X|X|X|
+|Jira|O|O|O|O|X|X|X|X|
+|**Sprint**|O|O|O|O|O|O|O|O|
 
 **SPRINT has 5 UNIQUE features**
 1. **Quantitative Contritution Analysis**<br>
