@@ -12,7 +12,6 @@
 
 ## Implementation Plan
 
-## Testing Plan
 |Page|Tasks|Priority|Time|Sprint|Assignee|Finished|
 |----|-----|--------|----|------|--------|--------|
 |Log In|     |        |    |      |        |        |
@@ -23,6 +22,8 @@
 |Calendar|     |        |    |      |        |        |
 |Tasks|     |        |    |      |        |        |
 |Documents|     |        |    |      |        |        |
+
+## Testing Plan
 
 ### Unit testing
 
