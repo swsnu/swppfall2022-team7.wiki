@@ -1,16 +1,45 @@
-## Document Revision History
+# Document Revision History
 `Rev. 1.0 2022-10-22 - initial version`
 
-## System Architecture
+# System Architecture
+client - Nginx - Front server<br>
+               - Gunicorn - Django<br>
+               - MySQL server ⇗<br>
+(figure 1)
 
-## Design Details
+(description blahblah)
 
-### Frontend
+# Design Details
 
-### Backend
+## Frontend Details
 
+### View
+UI/UX
 
-## Implementation Plan
+### Components
+Components
+
+### Reducer
+Reducer ...
+
+### Action
+Action ...
+
+## Backend Details
+
+### ER Diagram
+ERD figure
+
+### API Spec
+|Model|API|GET|POST|PUT|DELETE|
+|----|-----|--------|----|------|--------|
+|User|     |        |    |      |        |
+|Task|     |        |    |      |        |
+|Document|     |        |    |      |        |
+|Project|     |        |    |      |        |
+|Calendar|     |        |    |      |        |
+
+# Implementation Plan
 
 |Page|Tasks|Priority|Time|Sprint|Assignee|Finished|
 |----|-----|--------|----|------|--------|--------|
@@ -23,9 +52,9 @@
 |Tasks|     |        |    |      |        |        |
 |Documents|     |        |    |      |        |        |
 
-## Testing Plan
+# Testing Plan
 
-### Unit testing
+## Unit testing
 
 * Frontend : Jest & Enzyme
 * Backend  : Default Python Unit Test
@@ -33,13 +62,13 @@
 * Every components should be tested.
 * Every components will be tested just after it is created.
 
-### Functional Testing
+## Functional Testing
 
 * Frontend : Jest & Enzyme
 * Backend  : Default Python Unit Test
 * We aim for code coverage to be >80%.
 * If needed, we will mock data to emulate database(MySQL) behavior.
 
-### Acceptance & Integration Testing
+## Acceptance & Integration Testing
 
 * We will use Travis CI for integration testing.
