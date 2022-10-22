@@ -1,16 +1,16 @@
-# Document Revision History
+## Document Revision History
 `Rev. 1.0 2022-10-22 - initial version`
 
-# System Architecture
+## System Architecture
 
-# Design Details
+## Design Details
 
-# Implementation Plan
+## Implementation Plan
 
-# Testing Plan
+## Testing Plan
 
-## Unit testing
+### Unit testing
 
-## Functional Testing
+### Functional Testing
 
-## Acceptance & Integration Testing
+### Acceptance & Integration Testing
