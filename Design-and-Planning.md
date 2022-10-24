@@ -14,7 +14,7 @@ client - Nginx - Front server<br>
 ## Frontend Details
 
 ### View
-UI/UX
+![프레젠테이션2](https://user-images.githubusercontent.com/3954610/195657311-2356bf53-dcdc-464b-affe-a7a48e2eb56f.png)
 
 ### Components
 Components
@@ -28,7 +28,7 @@ Action ...
 ## Backend Details
 
 ### ER Diagram
-ERD figure
+<img width="791" alt="스크린샷 2022-10-24 오후 1 32 01" src="https://user-images.githubusercontent.com/3954610/197448968-f66f01ea-9f54-4d5d-919c-c3170e2c06a1.png">
 
 ### API Spec
 |Model|API|GET|POST|PUT|DELETE|
