@@ -2,9 +2,9 @@
 `Rev. 1.0 2022-10-22 - initial version`
 
 # System Architecture
-<img width="1058" alt="스크린샷 2022-10-24 오후 2 26 31" src="https://user-images.githubusercontent.com/3954610/197454243-277f7132-20a7-401b-99e7-4895e0e610af.png">
+<img width="1058" alt="스크린샷 2022-10-24 오후 2 38 03" src="https://user-images.githubusercontent.com/3954610/197455322-7cb6e795-4183-4e9f-b29d-94ff77119133.png">
 
-Description
+We use AWS EC2 as a server and AWS S3 for storing documents that is uploaded through our service. Nginx http server is used because it is light and fast web server and can be utilized for reverse proxy. To establish our system safe and easy to scale up, building docker images of frontend & backend would be a good option. We use Guincorn to handle simultaneous backend request instead of uWSGI.
 
 # Design Details
 
