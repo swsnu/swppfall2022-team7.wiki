@@ -38,8 +38,40 @@ Components
 - NotificationState
   - user: UserState, content, checked: boolean
 
-### Action
-Action ...
+### Actions
+|Slice|Action|Function|
+|--|--|--|
+|User|signUp(email, name, password)|sign up a new user|
+||login(email, password)|login user|
+||logout()|logout user|
+||editUser(userId)|edit user information|
+||deleteUser(userId)|delete user|
+|Project|getProject(userId)|get user-involved projects|
+||createProject(project: ProjectState)|create new project|
+||editProject(projectId)|edit project|
+||deleteProject(projectId)|delete project|
+|Meeting|getMeeting(projectId)|get meetings under a project|
+||createMeeting(meeting: MeetingState)|create new meeting|
+||editMeeting(meetingId)|edit meeting|
+||deleteMeeting(meetingId)|delete meeting|
+|Task|getTask(projectId)|get tasks under a project|
+||createTask(task: taskState)|create new task|
+||editTask(taskId)|edit task|
+||deleteTask(taskId)|delete task|
+|Comment|getComment(taskId)|get comments under a task|
+||createComment(comment: CommentState)|create new comment|
+||editComment(commentId)|edit comment|
+||deleteComment(commentId)|delete comment|
+|Reaction|getReaction(commentId)|get reactions under a comment|
+||createReaction(reaction: ReactionState)|create new reaction|
+||editReaction(reactionId)|edit reaction|
+||deleteReaction(reactionId)|delete reaction|
+|Document|getDocument(documentSpaceId)|get documents under a document space|
+||createDocument(document)|create new document|
+|DocumentSpace|getDocumentSpace(projectId)|get document spaces under a project|
+||createDocumentSpace(documentSpace)|create new document space|
+||editDocumentSpace(documentSpaceId)|edit document space|
+||deleteDocumentSpace(documentSpaceId)|delete document space|
 
 ## Backend Details
 
