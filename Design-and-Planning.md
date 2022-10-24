@@ -2,12 +2,9 @@
 `Rev. 1.0 2022-10-22 - initial version`
 
 # System Architecture
-client - Nginx - Front server<br>
-               - Gunicorn - Django<br>
-               - MySQL server ⇗<br>
-(figure 1)
+<img width="1058" alt="스크린샷 2022-10-24 오후 2 26 31" src="https://user-images.githubusercontent.com/3954610/197454243-277f7132-20a7-401b-99e7-4895e0e610af.png">
 
-(description blahblah)
+Description
 
 # Design Details
 
