@@ -14,7 +14,8 @@ We use AWS EC2 as a server and AWS S3 for storing documents that are uploaded th
 ![프레젠테이션2](https://user-images.githubusercontent.com/3954610/195657311-2356bf53-dcdc-464b-affe-a7a48e2eb56f.png)
 
 ### Components
-Components
+![Component](https://user-images.githubusercontent.com/98588853/197526046-0d84ed96-8c7b-4d97-ae7a-ffc7d6e4cf14.png)
+- Using Ant-Design, dx-react-scheduler, react-dnd libraries.
 
 ### Reducer
 - UserState
