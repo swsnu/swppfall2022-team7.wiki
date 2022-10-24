@@ -16,8 +16,27 @@ We use AWS EC2 as a server and AWS S3 for storing documents that is uploaded thr
 ### Components
 Components
 
-### Reducer
-Reducer ...
+### States
+- UserState
+  - email, password, phoneNumber, projects: ProjectState[]
+- ProjectState
+  - name, subject, users: UserState[]
+- MeetingState
+  - project: ProjectState, meetAt, content
+- TaskState
+  - name, project: ProjectState, content, assignee: UserState, createdAt, updatedAt, untilAt
+- CommentState
+  - user: UserState, task: TaskState, content
+- ReactionState
+  - user: UserState, comment: CommentState, emoji
+- DocumentState
+  - name, document, createdAt, head: boolean
+- DocumentSpaceState
+  - name, project: ProjectState, documents: DocumentState[]
+- TimeTableState
+  - user: UserState, schedule
+- NotificationState
+  - user: UserState, content, checked: boolean
 
 ### Action
 Action ...
