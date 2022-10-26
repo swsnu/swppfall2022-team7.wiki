@@ -119,12 +119,24 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 |Log In|User login & redirect to main page|low|1day|      |        |        |
 |Log Out|User logout|low|1day|      |        |        |
 |Sign Up|Create new user|medium|1day|      |        |        |
-|Profile|Show user's profile|        |    |      |        |        |
-|       |Let user edit his or her profile|        |    |      |        |        |
-|Main Page||        |    |      |        |        |
-|Calendar|     |        |    |      |        |        |
-|Tasks|     |        |    |      |        |        |
-|Documents|     |        |    |      |        |        |
+|My Page|Show user's profile|        |    |      |        |        |
+|Profile edit page|Let user edit his or her profile|        |    |      |        |        |
+|Main Page||List up all the projects belog to the user|    |      |        |        |
+|       |List up all the notifications|        |    |      |        |        |
+|ComposeProject Page||Create new project|    |      |        |        |
+|       |Send Email to the team members|        |    |      |        |        |
+|Project Main Page|Show project information and task list|        |    |      |        |        |
+|       |Show Contribution Summary as a graph|        |    |      |        |        |
+|Project Management Page|Let user edit the project info|        |    |      |        |        |
+|Project Calendar|Show the task deadline and team meeting schedule|        |    |      |        |        |
+|Create Project Meeting|Create new team meeting|        |    |      |        |        |
+|Create Task|Create new task|        |    |      |        |        |
+|               |Create new document|        |    |      |        |        |
+|Document List|List up all the documents|        |    |      |        |        |
+|Document detail|List up all the version changes of the document|        |    |      |        |        |
+|Task View and Edit|Show task information|        |    |      |        |        |
+|   ||Upload document|    |      |        |        |
+||Let user leave the comment|        |    |      |        |        |
 
 # Testing Plan
 
