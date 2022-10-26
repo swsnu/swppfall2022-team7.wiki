@@ -121,9 +121,9 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 |Sign Up|Create new user|medium|1day|      |        |        |
 |My Page|Show user's profile|        |    |      |        |        |
 |Profile edit page|Let user edit his or her profile|        |    |      |        |        |
-|Main Page||List up all the projects belog to the user|    |      |        |        |
+|Main Page|List up all the projects belog to the user|    |      |        |        ||
 |       |List up all the notifications|        |    |      |        |        |
-|ComposeProject Page||Create new project|    |      |        |        |
+|ComposeProject Page|Create new project|    |      |        |        ||
 |       |Send Email to the team members|        |    |      |        |        |
 |Project Main Page|Show project information and task list|        |    |      |        |        |
 |       |Show Contribution Summary as a graph|        |    |      |        |        |
@@ -135,7 +135,7 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 |Document List|List up all the documents|        |    |      |        |        |
 |Document detail|List up all the version changes of the document|        |    |      |        |        |
 |Task View and Edit|Show task information|        |    |      |        |        |
-|   ||Upload document|    |      |        |        |
+|   |Upload document|    |      |        |        ||
 ||Let user leave the comment|        |    |      |        |        |
 
 # Testing Plan
