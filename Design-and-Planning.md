@@ -116,11 +116,12 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 
 |Page|Tasks|Priority|Time|Sprint|Assignee|Finished|
 |----|-----|--------|----|------|--------|--------|
-|Log In|     |        |    |      |        |        |
-|Log Out|     |        |    |      |        |        |
-|Sign Up|     |        |    |      |        |        |
-|Profile|     |        |    |      |        |        |
-|Main Page|     |        |    |      |        |        |
+|Log In|User login & redirect to main page|low|1day|      |        |        |
+|Log Out|User logout|low|1day|      |        |        |
+|Sign Up|Create new user|medium|1day|      |        |        |
+|Profile|Show user's profile|        |    |      |        |        |
+|       |Let user edit his or her profile|        |    |      |        |        |
+|Main Page||        |    |      |        |        |
 |Calendar|     |        |    |      |        |        |
 |Tasks|     |        |    |      |        |        |
 |Documents|     |        |    |      |        |        |
