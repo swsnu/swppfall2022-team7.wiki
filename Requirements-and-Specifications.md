@@ -2,6 +2,7 @@
 ## Document Revision History
 <code>
 Rev. 1.0 2022-10-12 - initial version
+Rev. 1.1 2022-10-27 - simplify User Interface & unify terminology in User Story
 </code>
 
 ## Backgrounds
@@ -68,7 +69,7 @@ Students should be able to easily handle the system without intensive practice o
 
 
 ## User Interface Requirements
-![프레젠테이션2](https://user-images.githubusercontent.com/3954610/195657311-2356bf53-dcdc-464b-affe-a7a48e2eb56f.png)
+![프레젠테이션2](https://user-images.githubusercontent.com/3954610/198174451-b075e5ec-c392-4106-9c7e-c1952cd0ff6c.png)
 
 
 ## User Story
