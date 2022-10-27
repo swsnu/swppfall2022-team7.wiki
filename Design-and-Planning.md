@@ -14,8 +14,13 @@ We use AWS EC2 as a server and AWS S3 for storing documents that are uploaded th
 ![프레젠테이션2](https://user-images.githubusercontent.com/3954610/198174451-b075e5ec-c392-4106-9c7e-c1952cd0ff6c.png)
 
 ### Components
-![Component](https://user-images.githubusercontent.com/98588853/197526905-8acd13e3-5598-4ad7-9d00-09c879367a46.png)
+![Component](https://user-images.githubusercontent.com/98588853/198262800-be357483-d9e2-4634-95f6-b2fa49d5ab60.png)
 - Using Ant-Design, dx-react-scheduler, react-dnd libraries.
+
+### Dependencies
+![Dependency](https://user-images.githubusercontent.com/98588853/198262876-7c9eccb3-43e1-4bbf-a878-dc2ba98e53e7.png)
+- Solid lines for link, navigation, relationships between components and dotted lines for subcomponent relationships.
+- Component 'Menu' is a subcomponent to the others, so for the convenience, dotted lines are ommited which start from 'Menu' component.
 
 ### Reducer
 - UserState
