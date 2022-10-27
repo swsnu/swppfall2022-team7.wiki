@@ -122,21 +122,21 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 |My Page|Show user's profile|medium|2day|      |        |        |
 |Profile edit page|Let user edit his or her profile|medium|2day|      |        |        |
 |                      |Let user update their timetable|medium|2day|      |        |        |
-|Main Page|List up all the projects belog to the user|high|1day|3|김상훈, 최석우||
+|Main Page|List up all the projects belog to the user|high|1day|3|김상훈<br>최석우||
 |              |List up all the notifications|medium|1day|4|        |        |
-|ComposeProject Page|Create new project|very high|2day|3|최석우, 김상훈||
+|ComposeProject Page|Create new project|very high|2day|3|최석우<br>김상훈||
 |                             |Send Email to the team members|medium|1day|4|        |        |
-|Project Main Page|Show project information and task list|high|1day|3|김상훈, 최석우|        |
+|Project Main Page|Show project information and task list|high|1day|3|김상훈<br>최석우|        |
 |                        |Show Contribution Summary as a graph|high|2day|4|        |        |
 |Project Management Page|Let user edit the project info|medium|1day|      |        |        |
-|Project Calendar|Show the task deadline and team meeting schedule|medium|1day|4|최석우, 김상훈|        |
+|Project Calendar|Show the task deadline and team meeting schedule|medium|1day|4|최석우<br>김상훈|        |
 |Create Project Meeting|Create new team meeting|medium|1day|4|        |        |
-|Create Task|Create new task|very high|2day|3|주형진, 이상현|        |
-|               |Create new document|very high|2day|3|이상현, 주형진|        |
+|Create Task|Create new task|very high|2day|3|주형진<br>이상현|        |
+|               |Create new document|very high|2day|3|이상현<br>주형진|        |
 |Document List|List up all the documents|medium|1day|      |        |        |
 |Document detail|List up all the version changes of the document|medium|1day|      |        |        |
-|Task View and Edit|Show task information|very high|2day|3|주형진, 이상현|        |
-|                         |Upload document|high|2day|3|이상현, 주형진|          |
+|Task View and Edit|Show task information|very high|2day|3|주형진<br>이상현|        |
+|                         |Upload document|high|2day|3|이상현<br>주형진|          |
 |                         |Let user leave the comment|medium|1day|4|        |        |
 
 # Testing Plan
