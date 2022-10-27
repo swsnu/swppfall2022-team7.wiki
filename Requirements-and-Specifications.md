@@ -1,9 +1,7 @@
 # Team 7 : SPRINT
 ## Document Revision History
-<code>
-Rev. 1.0 2022-10-12 - initial version
-Rev. 1.1 2022-10-27 - simplify User Interface & unify terminology in User Story
-</code>
+<pre><code>Rev. 1.0 2022-10-12 - initial version
+Rev. 1.1 2022-10-27 - simplify User Interface & unify terminology in User Story</code></pre>
 
 ## Backgrounds
 <img src="https://user-images.githubusercontent.com/3954610/195656822-658f17f9-ea67-48d2-bc65-4d620c506724.png"  width="800" height="500"/>
