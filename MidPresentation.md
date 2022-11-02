@@ -1,6 +1,7 @@
 # Table of Contents
-1. Intro (1 min) - 이상현, 최석우
-2. Live Demo (5 min) - 김상훈, 주형진
+1. Intro (1 min) - 최석우
+2. Live Demo (4 min) - 김상훈, 주형진
+3. Further Implementation (1 min) - 이상현
 3. QnA (4 min) - all members
 
 # Intro
@@ -17,6 +18,7 @@
 * Document Page: Listing documents of the project. User can change HEAD of the document on the page.
 
 # Further Implementation
+1 min
 
 # QnA
 4 min
