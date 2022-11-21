@@ -131,7 +131,7 @@ ManyToManyField in Django is converted into a NEW entity and two OneToMany relat
 |               | /api/documents/detail/:document_id/m/| X                                       | X                                  | Change document detail (like HEAD) | Delete document                    |
 | Comment       | /api/comment/:task_id/               | Get comment list of the task            | X                                  | X                                  | X                                  |
 |               | /api/comment/:task_id/m/             | X                                       | Create new comment to the task     | X                                  | X                                  |
-|               | /api/comment/detail/:comment_id      | Get comment detail                      | X                                  | X                                  | X                                  |
+|               | /api/comment/detail/:comment_id/     | Get comment detail                      | X                                  | X                                  | X                                  |
 |               | /api/comment/detail/:comment_id/m/   | X                                       | X                                  | Change comment content             | Delete comment                     |
 | Reaction      | /api/reaction/:comment_id/           | Get reaction list of the comment        | X                                  | X                                  | X                                  |
 |               | /api/reaction/:comment_id/m/         | X                                       | Create new reaction to the comment | X                                  | X                                  |
