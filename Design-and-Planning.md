@@ -3,7 +3,7 @@
 Rev. 1.1 2022-11-21 - Modify API Spec (For Successful Quality Pass)</code></pre>
 
 # System Architecture
-<img width="988" alt="스크린샷 2022-10-27 오후 2 08 04" src="https://user-images.githubusercontent.com/3954610/198196928-ab835561-2b6f-4a67-8e6b-fc7d419e7b0a.png">
+<img width="1085" alt="스크린샷 2022-11-26 오후 2 28 40" src="https://user-images.githubusercontent.com/3954610/204073749-9540d356-80cc-4014-b17c-19b0863500b7.png">
 
 We use AWS EC2 as a server and AWS S3 for storing documents that are uploaded through our service. Nginx http server is used because it is light and fast web server and can be utilized for reverse proxy. To establish our system safe and easy to scale up, building docker images of frontend & backend would be a good option. We use Guincorn to handle simultaneous backend request instead of uWSGI. We chose Flux for design pattern of frontend, so React and Redux will form Dispatcher-Action-View structure.
 
