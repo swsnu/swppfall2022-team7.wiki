@@ -1,6 +1,7 @@
 # Document Revision History
 <pre><code>Rev. 1.0 2022-10-22 - initial version
-Rev. 1.1 2022-11-21 - Modify API Spec (For Successful Quality Pass)</code></pre>
+Rev. 1.1 2022-11-21 - Modify API Spec (For Successful Quality Pass)
+Rev. 1.2 2022-11-26 - Modify Architecture Figure (Redux -> Zustand)</code></pre>
 
 # System Architecture
 <img width="1085" alt="스크린샷 2022-11-26 오후 2 28 40" src="https://user-images.githubusercontent.com/3954610/204073749-9540d356-80cc-4014-b17c-19b0863500b7.png">
